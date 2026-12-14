@@ -126,5 +126,4 @@ def milestone0(data):
     layout=create_layout(care_areas)
     centers=hex_centers(layout,s)
     filters=rectangle_points(care_areas,centers)
-    centroid_val=centroid(filters)
-    return centroid_val
+    return filters
