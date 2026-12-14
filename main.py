@@ -10,7 +10,7 @@ def main():
         temp=milestone0(data)
         result.append(temp)
 
-    with open("output.json","w",encoding="utf-8") as f:
+    with open("output1.json","w",encoding="utf-8") as f:
         json.dump(result,f)
 
 main()

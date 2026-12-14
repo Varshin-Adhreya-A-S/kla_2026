@@ -108,17 +108,6 @@ def rectangle_points(care_areas,centers):
             if x>p1.x and y>p1.y and x<p4.x and y<p4.y:
                 filters.append((x,y))
     return filters
-    
-def centroid(filters):
-    cx=0
-    cy=0
-    c=0
-    for x,y in filters:
-        c+=1
-        cx+=x
-        cy+=y
-    c=float(c)
-    return [cx/c,cy/c]
 
 def milestone0(data):
     s=data.side
